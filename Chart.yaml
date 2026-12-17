@@ -7,6 +7,10 @@ type: application
 
 version: 0.0.28
 
+annotations:
+  # Who manages the reagent. Prefixes the chart name in the API group: v<major>.<vendor><chart name>
+  crd.bundle.helmetica.io/vendor: vshn
+
 appVersion: "1.16.0"
 
 dependencies:
